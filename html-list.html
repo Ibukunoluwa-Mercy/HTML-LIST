@@ -3,39 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML LIST</title>
+    <title>Sign Up - HTML LIST</title>
 </head>
 <body>
-    <!-- Arrangemet/collectiono of items -->
-    <!-- ordered list: List that have heiracrchy -->
-    <!-- 1. Rice -->
-    <!-- 2. Beans -->
-    <!-- 3. semo -->
-    
-    <!-- unordered List -->
-    <!-- Decription list -->
-    <h5>Html list </h5>
-    <h1>List of Carbohydrate</h1>
-    <ol>
-        <li>Rice</li>
-        <li>Beans</li>
-        <li>sphag</li>
-    </ol>
+    <h1>Sign Up Page</h1>
+    <form action="#" method="POST">
+        <label for="fullname">Full Name:</label><br>
+        <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
 
-    <p>List of Protein</p>
-    <ul>
-        <li>Beans</li>
-        <li>Egg</li>
-        <li>fish</li>
-    </ul>
+        <label for="email">Email Address:</label><br>
+        <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
 
-    <!-- descriptive list: it gives us the definition of what is listed out -->
-     <dl>
-        <dt>Html</dt>
-        <dd>HyperText Mark-up Language</dd>
-        <dt>Beans</dt>
-        <dd>Beans is a food, a type of protein that builds up the body</dd>
-     </dl>
-     
+        <label for="password">Password:</label><br>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required><br><br>
+
+        <label for="confirm_password">Confirm Password:</label><br>
+        <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm your password" required><br><br>
+
+        <button type="submit">Sign Up</button>
+    </form>
 </body>
 </html>
